@@ -1,0 +1,29 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": {{ canonical_url | jsonify }},
+  "name": {{ page_title | jsonify }},
+  "dateModified": {{ page.last_modified_at | date_to_xmlschema | jsonify }},
+  "mainEntity": {
+    "@type": "Person",
+    "@id": {{ canonical_url | append: '#person' | jsonify }},
+    "name": {{ site.title | jsonify }},
+    "alternateName": "冯沅君",
+    "url": {{ canonical_url | jsonify }},
+    "image": {{ '/assets/img/ink-profile.png' | absolute_url | jsonify }},
+    "description": {{ description | jsonify }},
+    "jobTitle": "PhD student in Information Systems",
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "University of Lausanne",
+      "department": { "@type": "Organization", "name": "HEC Lausanne" }
+    },
+    "sameAs": [
+      {{ site.data.socials.work_url | jsonify }},
+      {{ site.data.socials.scholar_userid | prepend: 'https://scholar.google.com/citations?user=' | jsonify }},
+      {{ site.data.socials.linkedin_username | prepend: 'https://www.linkedin.com/in/' | append: '/' | jsonify }}
+    ]
+  }
+}
+</script>

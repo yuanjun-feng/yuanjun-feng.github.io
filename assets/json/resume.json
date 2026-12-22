@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-10",
+  "last_updated": "2026-12",
   "basics": {
     "name": "Yuanjun Feng",
     "status": "Ph.D. Student in Information Systems",
@@ -136,10 +136,29 @@
         "Stefan Feuerriegel",
         "Yash Raj Shrestha"
       ],
-      "year": 2026,
-      "venue": "arXiv",
-      "status": "Preprint",
+      "year": 2027,
+      "venue": "ACM WSDM 2027",
+      "status": "Accepted",
       "url": "https://arxiv.org/abs/2608.23026"
+    }
+  ],
+  "funding": [
+    {
+      "name": "HEC Research Fund",
+      "institution": "HEC Lausanne, University of Lausanne",
+      "years": "2026",
+      "amount": "CHF 5,000"
+    },
+    {
+      "name": "Swiss Academy of Humanities and Social Sciences",
+      "years": "2025",
+      "amount": "CHF 1,000"
+    },
+    {
+      "name": "HEC Research Fund",
+      "institution": "HEC Lausanne, University of Lausanne",
+      "years": "2024–2025",
+      "amount": "CHF 4,000"
     }
   ],
   "work": [
@@ -179,6 +198,14 @@
     }
   ],
   "presentations": [
+    {
+      "title": "Beyond Surface Cues: Disentangling Sociocultural Signals in Multilingual LLMs",
+      "venue": "ACM WSDM 2027",
+      "year": 2027,
+      "location": "Hong Kong",
+      "status": "Upcoming",
+      "url": "https://www.wsdm-conference.org/2027/"
+    },
     {
       "title": "AI Usage and Regulation Workshop",
       "year": 2025,

@@ -1,5 +1,9 @@
 <article class="work-entry">
-  <div class="work-meta"><span class="work-year">{{ entry.year }}</span><span class="work-venue {% if entry.abbr == 'Preprint' %}is-preprint{% endif %}">{{ entry.abbr }}</span></div>
+  <div class="work-meta">
+    <span class="work-year">{{ entry.year }}</span>
+    <span class="work-venue {% if entry.abbr == 'Preprint' %}is-preprint{% endif %}">{{ entry.abbr }}</span>
+    {% if entry.note %}<span class="work-topic">{{ entry.note | escape }}</span>{% endif %}
+  </div>
   <div class="work-body">
     <p class="work-topic">{{ entry.topic }}</p>
     <h3><a href="{{ entry.url }}">{{ entry.title }} <span class="work-arrow" aria-hidden="true">↗</span></a></h3>
