@@ -32,7 +32,7 @@ ninja.data = [{
           },
         },{id: "nav-curriculum-vitae",
           title: "Curriculum Vitae",
-          description: "Research, education, teaching, and professional experience.",
+          description: "Yuanjun Feng’s research, funding, teaching, and professional experience.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
@@ -81,6 +81,12 @@ ninja.data = [{
           section: "News",},{id: "news-interviewed-on-the-spilling-research-tea-show-️",
           title: 'Interviewed on the “Spilling Research Tea” show 🎙️',
           description: "",
+          section: "News",},{id: "news-i-received-a-chf-5-000-grant-from-the-hec-research-fund-at-the-university-of-lausanne",
+          title: 'I received a CHF 5,000 grant from the HEC Research Fund at the...',
+          description: "",
+          section: "News",},{id: "news-our-paper-beyond-surface-cues-was-accepted-at-wsdm-2027-i-ll-present-it-in-hong-kong-in-february-2027",
+          title: 'Our paper Beyond Surface Cues was accepted at WSDM 2027! I’ll present it...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
@@ -108,6 +114,13 @@ ninja.data = [{
         section: 'Socials',
         handler: () => {
           window.open("https://scholar.google.com/citations?user=mR7VyEwAAAAJ", "_blank");
+        },
+      },{
+        id: 'social-work',
+        title: 'Work',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://wp.unil.ch/aail/research-assistant-position/members/yuanjun-feng/", "_blank");
         },
       },{
       id: 'light-theme',
